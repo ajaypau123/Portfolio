@@ -88,8 +88,8 @@ window.PORTFOLIO_DATA = {
       description:
         "Responsive, theme-aware static portfolio site powered by a single JSON-like config file and hosted free on GitHub Pages.",
       tech: ["HTML5", "CSS3", "Vanilla JS", "GitHub Pages"],
-      repoUrl: "https://github.com/ajaypau123/ajaypau123.github.io",
-      liveUrl: "https://ajaypau123.github.io"
+      repoUrl: "https://github.com/ajaypau123/Portfolio",
+      liveUrl: "https://ajaypau123.github.io/Portfolio/"
     }
   ],
 
